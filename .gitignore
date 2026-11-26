@@ -3,3 +3,4 @@
 .venv/
 .store/
 node_modules
+config.bat

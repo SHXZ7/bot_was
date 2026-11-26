@@ -68,6 +68,8 @@ if HAVE_FASTEMBED:
         return v.indices.tolist(), v.values.tolist()
 else:
     from sentence_transformers import SentenceTransformer
+import utils.transport
+import utils.session
     _st = SentenceTransformer(DENSE_NAME, device="cpu")
 
     def dense_docs(texts):
